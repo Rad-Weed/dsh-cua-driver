@@ -1,0 +1,29 @@
+{
+  "name": "dsh-cua-driver",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Computer use through the Cua Driver native runtime",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "guidance.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "smoke.js"
+  ],
+  "dependencies": {
+    "@trycua/cua-driver": "^0.73.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

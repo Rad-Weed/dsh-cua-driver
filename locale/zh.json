@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "电脑操作（Cua Driver）",
+    "description": "接入 Cua Driver 原生运行时，让 Agent 在后台操作桌面应用与浏览器：25 个工具，元素寻址优先走无障碍，网页走 CDP。",
+    "detail": "docs/DETAIL.md"
+  }
+}

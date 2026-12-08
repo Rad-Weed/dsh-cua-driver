@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Computer use (Cua Driver) - probe build",
+    "description": "Probe build. Loads the Cua Driver native runtime once and records which driver tools and calls it exposes on this computer. Registers no model-visible tools yet.",
+    "detail": "docs/DETAIL.md"
+  }
+}
