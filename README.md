@@ -1,3 +1,5 @@
+> **Archived / discontinued.** DeepSeek Harness now ships native computer use, so this plugin is retired. It is kept read-only for reference only.
+
 # dsh-cua-driver
 
 DSH 插件：把 **Cua Driver** 的原生运行时接进来，让 Agent 在后台操作这台电脑的桌面应用和浏览器。
